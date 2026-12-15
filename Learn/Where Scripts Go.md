@@ -16,6 +16,6 @@ In Studio, the **Explorer** window (usually on the right) shows everything in yo
 - **LocalScript**: runs on a player's client.
 - **ModuleScript**: a reusable chunk of code other scripts can load.
 
-Don't worry about memorizing this. Claude puts things in the right place. Check [[My Game/What's Built|What's Built]] to see where everything lives.
+Don't worry about memorizing this. Claude puts things in the right place. Check [[My Game/What's Built|What's Built]] and the notes in `My Game/Systems/` to see where everything lives.
 
 Next: [[Reading Errors]]

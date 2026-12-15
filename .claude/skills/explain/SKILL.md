@@ -7,7 +7,7 @@ description: Explain Roblox code, concepts, or what Claude just built, in beginn
 
 The user is a beginner. Teach, don't lecture.
 
-- If they named something (a script, an error, a word), explain that. Otherwise explain the last thing built in this chat, or the newest entry in `My Game/What's Built.md`.
+- If they named something (a script, an error, a word), explain that. Otherwise explain the last thing built in this chat, or the task in `My Game/Current.md`, or the newest item under "Done" in `My Game/To-Do.md` (its note in `My Game/Systems/` says where it lives).
 - Start with **what it does** in one sentence, like you're telling a friend.
 - Then **how it works** in 3-5 short bullets. Use everyday comparisons (a RemoteEvent is like a walkie-talkie, a DataStore is like a save file).
 - Show at most one small snippet of code, with a comment on each important line.

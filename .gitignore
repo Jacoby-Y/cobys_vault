@@ -10,3 +10,6 @@
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Reference images Claude downloads on demand (third-party art, not ours to redistribute)
+References/images/

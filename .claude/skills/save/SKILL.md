@@ -6,9 +6,9 @@ description: Save the Roblox place and bring the game notes up to date. Use when
 # Save
 
 1. **Save the place** in Studio (`save_place`). If it fails, tell them to press Ctrl+S (Cmd+S on Mac) in Studio.
-2. **Catch the notes up** on everything done since the last save:
-   - `My Game/To-Do.md`: finished items moved to "Done", new ideas added.
-   - `My Game/What's Built.md`: one entry per new working feature (what it does, where it lives in Studio).
-   - `My Game/Decisions.md`: any real choices made.
-   - `My Game/Bugs.md`: anything still broken goes under "Open".
-3. **Tell them** in a few lines: ✅ saved, what got done this session, and what's first on the list next time ("Next time, type `/next` to build: ...").
+2. **Bring the notes up to date** (rules in "Their game's memory" in `CLAUDE.md`). Edit existing entries; don't add duplicates of what's already there.
+   - **Task finished?** Do every step of "Wrap-up: done means clean".
+   - **Task still in progress?** Do a "Checkpoint": `Current.md` must say what's done, the exact next step, and what's temporary in Studio, so the next chat can carry on from it alone.
+   - Anything still broken goes under "Open" in `Bugs.md`.
+3. **Tidy.** Check every file in `My Game/` against its size limit. Trim To-Do's "Done" to the last 10, merge or shorten anything over its limit, and delete what's no longer true.
+4. **Tell them** in a few lines: ✅ saved, what got done this session, and what comes next ("Next time, type `/next` to ..." with the next step from `Current.md`, or the top of the To-Do list).

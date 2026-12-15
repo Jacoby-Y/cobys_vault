@@ -35,13 +35,14 @@ Ask these one by one, in casual language. Accept short answers. Offer 2-3 exampl
 4. What's the vibe? (cartoony, spooky, realistic, cozy...)
 5. Any games that inspire it?
 
-If the idea is enormous, gently say: "Let's start with the smallest version that's fun, and grow it from there."
+If the idea is enormous, gently say: "Let's start with the smallest version that's fun, and grow it from there." For a big game (RPG, MMO, lots of systems), also mention that you'll set up a code structure that can grow (`My Game/Architecture.md`), and later offer to keep the code as files on disk (see "Growing into a big game" in `CLAUDE.md`).
 
 ## 4. Fill in the notes
 - Rewrite `My Game/Game Idea.md` with their answers, in their words. Remove the "Blank template" line.
 - Fill "First playable version" with the 3-5 smallest pieces that make the core loop fun.
 - Replace `My Game/To-Do.md` "Now" with those pieces as checkboxes (smallest and most visible first; usually the map or main object comes first). Put bigger ideas under "Later".
-- Add a `Decisions.md` entry if they made a real choice (e.g. "single-player first, multiplayer later").
+- Add a `Decisions.md` entry if they made a real game-wide choice (e.g. "single-player first, multiplayer later").
+- Write the vibe into `My Game/Style Guide.md` as a one-line art direction. The quality skills fill in the rest the first time they're used.
 
 ## 5. Finish
 Show the "Now" list and say: "Type `/next` and I'll build the first one in Studio." Don't build anything yet unless they ask.

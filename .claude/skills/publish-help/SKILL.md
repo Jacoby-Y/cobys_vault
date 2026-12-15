@@ -15,7 +15,9 @@ Walk them through it one step at a time, waiting for "done" between steps. Roblo
    - Robux purchases that give random items without showing odds and checking PolicyService;
    - DataStore keys built from player names instead of UserId.
    Fix these before publishing (ask first). They can get the game taken down.
-4. Save the place.
+4. **Greybox check.** Use `search_game_tree` for any `Greybox` folder or `GB_`-named instance, and read "Known limits" in the system notes. Greybox must be finished or removed before the game goes public (a private test with friends is fine; say what's still greybox).
+5. **Leftovers check.** No test parts, debug scripts or leftover debug prints (`script_grep` for `print(`), and `My Game/Current.md` has nothing half-done that players would see.
+6. Save the place.
 
 ## Steps to cover
 1. **Publish to Roblox** from Studio (File → Publish to Roblox), with a name and description.
@@ -26,4 +28,4 @@ Walk them through it one step at a time, waiting for "done" between steps. Roblo
 6. **Test on a phone** if they can. Lots of Roblox players are on mobile.
 
 ## After
-Add a `Decisions.md` entry with the publish date and settings chosen, and add "Get feedback from 3 players" to `To-Do.md`.
+Add or update a `Decisions.md` entry with the publish date and settings chosen, and add "Get feedback from 3 players" to `To-Do.md`.

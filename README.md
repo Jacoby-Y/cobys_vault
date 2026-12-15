@@ -88,10 +88,11 @@ Or just talk normally: *"add a coin that gives 10 points"*, *"make the door open
 | | |
 |---|---|
 | `START HERE.md` | Quick guide |
-| `My Game/` | Your game's memory: idea, to-do list, what's built, decisions, bugs. Claude keeps these updated. |
+| `My Game/` | Your game's memory: idea, to-do list, current task, what's built (one note per system in `Systems/`), code layout (`Architecture.md`), style guide, decisions, bugs. Claude keeps these short and up to date. |
 | `Learn/` | Short beginner explainers (server vs client, where scripts go, reading errors, saving data, Roblox's rules) |
 | `Ideas/` | Dump any idea here |
-| `Templates/` | Blank bug report and feature idea forms. Copy one, fill it in, and point Claude at it. |
+| `References/` | Links to great-looking game UI and worlds, sorted by style. Claude studies these before designing so your game doesn't look generic. |
+| `Templates/` | Blank bug report and feature idea forms (copy one, fill it in, and point Claude at it), plus the system note template Claude uses. |
 | `CLAUDE.md` | Instructions for Claude. You don't need to touch this. |
 
 **Optional:** open the folder in [Obsidian](https://obsidian.md) (free) to read your notes in a nicer app: **Open folder as vault** → pick this folder.
