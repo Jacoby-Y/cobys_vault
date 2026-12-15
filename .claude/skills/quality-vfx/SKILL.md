@@ -110,7 +110,8 @@ Default sparkle or white-square texture • Neon spheres as "energy" • constan
    - Rate over 100;
    - additive smoke, or LightInfluence not set;
    - Neon parts used as effects.
-2. **Frame by frame:** trigger the effect in play mode and `screen_capture` at about 0, 0.05, 0.15, 0.3, 0.6, 1.0 and 2.0 s (or use `video_capture`). For a tweak to an existing effect, the peak and 2 s frames are enough ("Check in proportion to the change" in `CLAUDE.md`). Look for a visible wind-up, a peak in the first quarter, a clean fade, and nothing left at 2 s. Write a short critique and improve at least once.
+Steps 2-4 and 6 need play mode, so do them only if the user asked you to playtest (see "No playtesting unless asked" in `CLAUDE.md`). Otherwise trigger the effect from an edit-mode `execute_luau` call for step 2 where possible, and give the user the rest as things to watch for.
+2. **Frame by frame:** trigger the effect and `screen_capture` at about 0, 0.05, 0.15, 0.3, 0.6, 1.0 and 2.0 s (or use `video_capture`). For a tweak to an existing effect, the peak and 2 s frames are enough ("Check in proportion to the change" in `CLAUDE.md`). Look for a visible wind-up, a peak in the first quarter, a clean fade, and nothing left at 2 s. Write a short critique and improve at least once.
 3. **Leak check:** count `workspace` descendants before triggering 20 times and 5 s after. The counts must match.
 4. **Spam test:** trigger 10 times per second for 5 s. FPS stays stable and stacking is capped.
 5. **Readability:** check against bright and dark backgrounds, with Bloom on and off. The target stays visible.

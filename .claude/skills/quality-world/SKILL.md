@@ -133,7 +133,7 @@ Run the script checks (3, 4, 6) before taking screenshots. For an edit to one pa
 2. **Overview:** a top-down and a 45° capture. Compare with the plan: clustered vegetation, a visible path network, no dead zones.
 3. **Float and gap scan** (`execute_luau`): raycast down from the bottom of each prop's bounding box and flag hits more than 0.5 studs away (or no hit), except things that float on purpose. Flag wall gaps and overlapping faces.
 4. **Scale and jump audit:** doors and halls against the metrics, props against a 5-stud rig, every gap under 9 studs and every ledge 6 studs or less.
-5. **Reachability:** PathfindingService from spawn to every point of interest, then walk it with `character_navigation` in play mode. Try to get out at every edge.
+5. **Reachability:** PathfindingService from spawn to every point of interest (edit mode). Walking it with `character_navigation` and trying to get out at every edge is playtesting: only if the user asked (see "No playtesting unless asked" in `CLAUDE.md`); otherwise put it on their "how to try it" list.
 6. **Performance:** count unanchored parts, decorative parts that still collide, Precise-collision meshes, shadowed lights and unique mesh/texture IDs. Check the streaming settings.
 7. **Console:** no errors (often from free-model scripts).
 8. **Critique:** write a critique of the screenshots against the plan and the reference images, naming at least three concrete improvements. Fix them and capture again.

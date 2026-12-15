@@ -11,5 +11,8 @@
 .DS_Store
 Thumbs.db
 
+# Scratch folder /update-vault downloads into (deleted after each update)
+.vault-update/
+
 # Reference images Claude downloads on demand (third-party art, not ours to redistribute)
 References/images/

@@ -74,6 +74,7 @@ Claude asks you a few questions about your game and makes a plan. Then type `/ne
 | `/explain` | Explains what Claude just did, in plain English |
 | `/save` | Saves your game and updates your notes |
 | `/publish-help` | Walks you through putting your game on Roblox |
+| `/update-vault` | Gets the newest version of this vault (new commands, better instructions) without touching your game notes |
 
 Or just talk normally: *"add a coin that gives 10 points"*, *"make the door open when I touch it"*.
 
@@ -112,6 +113,9 @@ That's normal. It's asking before it changes your game. Click allow if it looks 
 
 **I messed something up in my game.**
 Tell Claude what happened and type `/fix`. If your game has been published or saved to Roblox, you can also roll back to an older version from **Version History** on your game's page in the [Creator Dashboard](https://create.roblox.com/dashboard/creations).
+
+**How do I get the newest version of the vault?**
+Type `/update-vault`. Claude downloads the latest version, shows you what's new and asks before changing anything. Your `My Game` notes, your ideas and anything you changed yourself are kept.
 
 **Can I make more than one game?**
 Yes. Download a fresh copy of this folder for each game.

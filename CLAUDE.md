@@ -90,7 +90,12 @@ You're connected to Roblox Studio through its built-in MCP server (tools from `R
 - **Right place?** If more than one Studio is open, ask which game to work on before changing anything.
 - **Don't trust your memory of Roblox APIs.** Roblox changes fast. Before writing Luau, call `list_roblox_skills` and load the skills that fit, and call `get_best_practices`. Use what they say over what you remember.
 - **Look before you change.** Use `search_game_tree`, `inspect_instance` and `script_read` to see what's there before editing.
-- **Build small, then test.** After each change: start play mode, check `get_console_output` for errors, take a `screen_capture` if it's visual, stop play mode. Fix errors before moving on.
+- **Build small, then check.** After each change, check it without playing the game: re-read the code you wrote (logic, names, server vs client, nil cases, players leaving), `script_grep` for anything you renamed, run edit-mode `execute_luau` audits where useful, and read `get_console_output` for errors. Take a `screen_capture` in edit mode if it's visual. Fix what you find before moving on.
+- **No playtesting unless asked.** Playtesting is slow, so don't do it on your own. Playtesting means starting play mode (`start_stop_play`), walking the character (`character_navigation`), simulated input (`user_keyboard_input`, `user_mouse_input`) or `video_capture`. When a piece is built and checked, save, set the next step in `Current.md` to "Playtest", and **stop and ask**: "Want me to playtest it, or do you want to try it yourself?" Give a 2-4 line "how to try it" list (what to press, what should happen) so they can test it themselves.
+  - If they want you to: playtest, report what you saw, then stop play mode.
+  - If they'll test it: wait for their result. Fix what they report, then wrap up.
+  - If they said earlier in the chat "you test it" or "always test", that counts as asking for the rest of the chat.
+  - Quality-skill checklist steps that need play mode follow this rule too: skip them unless asked, and put them on the "how to try it" list instead.
 - **Read the console, not all of it.** In a big game the output is noisy. Look for errors and warnings, especially from the scripts you touched. Quote only the lines that matter, never the whole log.
 - **Save often.** Save the place (`save_place`) after anything that works.
 - **Never delete** their scripts, models or parts without asking first.
@@ -122,5 +127,6 @@ Breaking these can get a game limited or taken down. See `Learn/Roblox Rules.md`
 - `/explain`: explain what was just built, beginner-style
 - `/save`: save the place, checkpoint or wrap up, and tidy the notes
 - `/publish-help`: checklist for publishing the game
+- `/update-vault`: get the newest vault instructions and skills from GitHub, keeping their game notes and their own changes
 
 They can also just talk normally. These are shortcuts.

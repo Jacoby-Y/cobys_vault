@@ -102,6 +102,7 @@ Same file and pitch every time • clipping, or one sound far louder than the re
    - Frequent sounds have variants or random pitch, plus a cap.
    - Music is 0.4 or less relative to SFX, and the master has a limiter.
    - Every button has a sound.
+Steps 2-4 need play mode, so do them only if the user asked you to playtest (see "No playtesting unless asked" in `CLAUDE.md`). Otherwise add them to the "listen for" list below.
 2. **Playtest:** `IsReady` becomes true, and the console shows no failed-asset errors.
 3. **Spam test:** spam actions for 2 minutes and listen for clipping, stacking or machine-gun repetition.
 4. **Walk every zone:** each one has an ambience bed and crossfades on entry.

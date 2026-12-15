@@ -17,6 +17,7 @@ That's it. Claude keeps the notes in [[My Game/To-Do|To-Do]], [[My Game/What's B
 | `/explain` | "What did you just do?" in plain English |
 | `/save` | Saves your game and updates your notes |
 | `/publish-help` | Steps to get your game live on Roblox |
+| `/update-vault` | Get the newest vault features, keeping your notes |
 
 You can also just talk to Claude normally: "add a coin that gives 10 points", "why is my door not opening?"
 

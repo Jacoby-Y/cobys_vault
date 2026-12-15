@@ -8,7 +8,7 @@ description: Walk the user through publishing their Roblox game and getting it r
 Walk them through it one step at a time, waiting for "done" between steps. Roblox's menus change, so check current steps with `http_get` on the Roblox creator docs (create.roblox.com/docs) for publishing and experience settings if you're unsure, instead of relying on memory.
 
 ## Before publishing, quick check
-1. Start play mode and check `get_console_output` for red errors. Offer to `/fix` any you find.
+1. Check `get_console_output` for red errors. Then ask whether you should do a quick playtest to look for more, or whether they'll press Play and check the Output window themselves. Offer to `/fix` any errors found.
 2. Look at `My Game/Bugs.md` "Open" and mention anything still broken.
 3. **Roblox rules check** (see `Learn/Roblox Rules.md`). Use `script_grep` to look for:
    - player-written text shown to others that isn't filtered with TextService, or has no per-player rate limit;
