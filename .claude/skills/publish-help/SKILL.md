@@ -1,0 +1,29 @@
+---
+name: publish-help
+description: Walk the user through publishing their Roblox game and getting it ready for players. Use when the user types /publish-help or asks how to publish, release, make the game public, or let friends play.
+---
+
+# Publish help
+
+Walk them through it one step at a time, waiting for "done" between steps. Roblox's menus change, so check current steps with `http_get` on the Roblox creator docs (create.roblox.com/docs) for publishing and experience settings if you're unsure, instead of relying on memory.
+
+## Before publishing, quick check
+1. Start play mode and check `get_console_output` for red errors. Offer to `/fix` any you find.
+2. Look at `My Game/Bugs.md` "Open" and mention anything still broken.
+3. **Roblox rules check** (see `Learn/Roblox Rules.md`). Use `script_grep` to look for:
+   - player-written text shown to others that isn't filtered with TextService, or has no per-player rate limit;
+   - Robux purchases that give random items without showing odds and checking PolicyService;
+   - DataStore keys built from player names instead of UserId.
+   Fix these before publishing (ask first). They can get the game taken down.
+4. Save the place.
+
+## Steps to cover
+1. **Publish to Roblox** from Studio (File → Publish to Roblox), with a name and description.
+2. **Game settings**: icon and thumbnails, genre, and which devices it supports (phone, PC, console).
+3. **Data saving**: if the game saves data (see `Learn/Saving Player Data.md`), it works in the published game automatically. To test saving inside Studio, turn on **Game Settings → Security → Enable Studio Access to API Services** (only possible after the first publish).
+4. **Privacy**: start private or friends-only to test with friends, then make it public when ready.
+5. **Maturity / content questionnaire**: Roblox asks about the game's content before it can be public. They should answer honestly.
+6. **Test on a phone** if they can. Lots of Roblox players are on mobile.
+
+## After
+Add a `Decisions.md` entry with the publish date and settings chosen, and add "Get feedback from 3 players" to `To-Do.md`.

@@ -1,0 +1,12 @@
+# Obsidian per-user state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Claude per-user settings
+.claude/settings.local.json
+
+# OS junk
+.DS_Store
+Thumbs.db
