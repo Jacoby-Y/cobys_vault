@@ -16,7 +16,7 @@ This folder is your game's **notebook**. Claude reads it every time, so it remem
 
 ```
 Set up the Roblox Starter Vault in this folder. Download everything from
-https://github.com/jacoby-y/cobys_roblox_vault straight into this folder (not a subfolder).
+https://github.com/Jacoby-Y/cobys_vault straight into this folder (not a subfolder).
 Then walk me through connecting Roblox Studio one step at a time, using
 the README. When that's done, help me plan my game by following
 .claude/skills/setup/SKILL.md.
