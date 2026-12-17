@@ -3,7 +3,7 @@
 Real, polished game UI grouped by style. Claude uses these before designing any UI (see the `quality-ui` skill). **Learn the principles. Never copy another game's art, layout or branding.**
 
 ## How Claude uses this file
-1. Pick the style that fits `My Game/Game Idea.md`, or the UI that already exists in the game.
+1. Pick the style that fits `My Game/Game Idea.md`, or the UI that already exists in the game. Start with the Roblox-made references in section 0; use the others for layout and hierarchy ideas.
 2. Download 2–3 images from that style into `References/images/ui/<style>/`. That folder is gitignored: the images belong to their creators and stay on this computer.
    ```
    curl -L -A "Mozilla/5.0" --create-dirs -o "References/images/ui/<style>/<name>.<ext>" "<image URL>"
@@ -14,6 +14,50 @@ Real, polished game UI grouped by style. Claude uses these before designing any 
 If a link has died, use the credit page to find the image, or pick another one from the same style.
 
 ---
+
+## 0. Built in Roblox (study these first)
+These were made in Roblox Studio, so they show what Frames, strokes, gradients and icons can really do. Compare your screens against these before the console-game references below, which are for **principles only** (layout, hierarchy, restraint), not a look to match with Frames.
+
+**Front-page (simulator / tycoon)**
+| Reference | Image | Take from it |
+|---|---|---|
+| Jumping sim HUD (SoaringKeyy) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/c/1/1/8/c118941d5ae6d0361f31dfad74a12ab3134396c3.jpeg | 3 identical currency pills top-center with "+" bubbles; round side buttons, each with its own color ring and a thick outline |
+| Jumping sim settings (same) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/5/7/9/2/57920ce1e1d9e0698389dd1c13835adcf07b3345.jpeg | Tilted heavy-outlined title over a stroked panel; rows with a red/green state dot; round red close button breaking the corner |
+| VIP / x2 store (its_zaiven) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/8/2/f/e/82fe2b47e07ab0f79badd767b36bb0dcc4546f73.jpeg | One wide hero card over two half cards, a gradient per product, outlined italic names, green price pills bottom-right |
+| Robux shop (FirstLostData) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/b/3/4/7/b3473bc56d909439b8aa42e4a9e1f7d20280d296.png | 3×2 grid with price top-left and amount bottom-right, patterned tile background, side category buttons. The thread is a step-by-step tutorial |
+| Wardrobe (Roblox UI/UX guide) | https://prod.docsiteassets.roblox.com/assets/game-design/ui-ux-design/ui-ux-design-14.png | Ribbon title, slanted blue tabs with icons, cream input field with a check button |
+
+**Clean / modern**
+| Reference | Image | Take from it |
+|---|---|---|
+| Loadout (Otron_TV) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/b/9/4/a/b94a4abd47a3e4c9487a1227f53fc5048ba9fbba.jpeg | Small all-caps tab row, dense skin grid, big item render with a title block on the right; navy plus one accent |
+| Save slots (Withoutruless) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/e/2/8/0/e280636747ff1fe2299ac8833d8eb805ed59f183.jpeg | 3 tall numbered cards: art, completion %, LOAD button and trash icon; the empty slot is a ghosted NEW GAME card |
+
+**RPG**
+| Reference | Image | Take from it |
+|---|---|---|
+| Stats allocation (Roblox UI/UX guide) | https://prod.docsiteassets.roblox.com/assets/game-design/ui-ux-design/ui-ux-design-11.png | Dark translucent panel, serif title, stat table left, colored attribute rows right |
+| Gear shop list (same guide) | https://prod.docsiteassets.roblox.com/assets/game-design/ui-ux-design/ui-ux-design-13.png | Narrow dark list: icon, serif name, gray category, coin price; coin total pinned at the top |
+| Illustrated menu (mewnmowse) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/c/f/4/6/cf461433681332f1e26847d6700a2fc21901bcba.jpeg | Painted item icons instead of flat glyphs; the ornate frame only on the sidebar and popup |
+
+**Horror**
+| Reference | Image | Take from it |
+|---|---|---|
+| Sketchbook controls (AlbertH55580) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/c/4/b/6/c4b626623a7702b16828466363d24963a08827dd.png | The menu is an in-world object: an open book, hand-drawn figures, paper tabs, grayscale only |
+| Main menu (Rylvns) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/2/4/4/6/2446def08365cb49349a1973d08ac13d48d078cd.jpeg | Almost no UI: a 3-item text list with thin bars and a distressed logo; the dark scene does the work |
+
+**Cozy / casual tycoon**
+| Reference | Image | Take from it |
+|---|---|---|
+| Restaurant workers (EGOTISMS) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/9/d/0/8/9d086cca2dce937b0581cc8877526a84a82b0ca7.jpeg | Cream panel, blue header with an icon, filter chips, portrait cards with level and price pills, padlocked cards for locked items |
+| Restaurant menu (same) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/6/0/a/1/60a19fd4dbafc1b239a2897fe87698ffafab9f97.jpeg | Collapsible blue section bars, a search field, food icon grid with price above and name below |
+
+**An original look** (proof that "not generic" doesn't need painted art)
+| Reference | Image | Take from it |
+|---|---|---|
+| Settings (Phaxyi) | https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/5X/d/c/d/1/dcd109911ee07b06507487a46c84c554bd614ddf.png | Lo-fi paper-and-terminal language: monospace labels, serif text, hatched dividers, "—Settings—" headers, used consistently |
+
+Credit pages: https://devforum.roblox.com/t/jumping-simulator-ui-showcase/2458759, https://devforum.roblox.com/t/professional-uiux-designer/5025049, https://devforum.roblox.com/t/how-to-make-ui-styled-for-simulator-detailed-tutorial/2895762, https://create.roblox.com/docs/production/game-design/ui-ux-design, https://devforum.roblox.com/t/open-roblox-uiux-designer-front-page-experience-1b-visits/4996994, https://devforum.roblox.com/t/show-off-your-ui-designs/311776/2628, https://devforum.roblox.com/t/show-off-your-ui-designs/311776/2074, https://devforum.roblox.com/t/show-off-your-ui-designs/311776/2730, https://devforum.roblox.com/t/show-off-your-ui-designs/311776/2882, https://devforum.roblox.com/t/show-off-your-ui-designs/311776/2629, https://devforum.roblox.com/t/portfolio-%E2%9C%B2-ui-designer-builder-5-years-experience/4947719
 
 ## 1. Roblox "front-page" (simulator, tycoon, fighting)
 **Look:**

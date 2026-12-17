@@ -117,7 +117,7 @@ Big games (RPGs, MMOs, anything with many systems) fall apart when every session
 ## Roblox rules (follow them always, and explain them when they come up)
 Breaking these can get a game limited or taken down. See `Learn/Roblox Rules.md`.
 - **Player-written text** that others see (signs, pet names, titles) must be filtered on the server with TextService, with a limit on how often each player can submit. Chat goes through TextChatService.
-- **Paid random items** (eggs, crates, spins bought with Robux) must show the odds of each item and check PolicyService, since they're not allowed for every player.
+- **Paid random items** (eggs, crates, spins, luck boosts) bought with Robux, **or with in-game currency that can be bought with Robux**, must show the % odds of every item before purchase and check PolicyService (`ArePaidRandomItemsRestricted`), since they're not allowed for every player. Restricted players get no access to them, even through currency.
 - **Saved data** is keyed by the player's UserId, never their name.
 
 ## Commands they can type

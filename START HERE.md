@@ -1,4 +1,4 @@
-# Start here 👋
+# Start here 
 
 This folder is your game's notebook. Claude reads it so it **remembers your game** between chats.
 

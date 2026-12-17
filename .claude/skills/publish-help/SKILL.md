@@ -12,12 +12,13 @@ Walk them through it one step at a time, waiting for "done" between steps. Roblo
 2. Look at `My Game/Bugs.md` "Open" and mention anything still broken.
 3. **Roblox rules check** (see `Learn/Roblox Rules.md`). Use `script_grep` to look for:
    - player-written text shown to others that isn't filtered with TextService, or has no per-player rate limit;
-   - Robux purchases that give random items without showing odds and checking PolicyService;
+   - random items (eggs, crates, spins, luck boosts) bought with Robux, or with any currency players can buy with Robux, that don't show % odds before purchase or don't check PolicyService `ArePaidRandomItemsRestricted` on the server;
    - DataStore keys built from player names instead of UserId.
    Fix these before publishing (ask first). They can get the game taken down.
 4. **Greybox check.** Use `search_game_tree` for any `Greybox` folder or `GB_`-named instance, and read "Known limits" in the system notes. Greybox must be finished or removed before the game goes public (a private test with friends is fine; say what's still greybox).
-5. **Leftovers check.** No test parts, debug scripts or leftover debug prints (`script_grep` for `print(`), and `My Game/Current.md` has nothing half-done that players would see.
-6. Save the place.
+5. **Credits check.** If the game uses icons or other assets that need credit (for example game-icons.net, CC BY 3.0; see "UI style" in `My Game/Style Guide.md`), make sure the credit is in the game description or a credits screen.
+6. **Leftovers check.** No test parts, debug scripts or leftover debug prints (`script_grep` for `print(`), and `My Game/Current.md` has nothing half-done that players would see.
+7. Save the place.
 
 ## Steps to cover
 1. **Publish to Roblox** from Studio (File → Publish to Roblox), with a name and description.

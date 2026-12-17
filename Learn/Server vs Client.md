@@ -9,9 +9,9 @@ Every Roblox game runs in two places at once:
 Players (and cheaters) control their own client. They **can't** control the server.
 
 So:
-- ✅ The server decides: coins, damage, who won, what you bought, what gets saved.
-- ✅ The client handles: buttons, menus, camera, sounds, "looks nice" effects.
-- ❌ Never let the client say "give me 1000 coins". The server should check.
+- The server decides: coins, damage, who won, what you bought, what gets saved.
+- The client handles: buttons, menus, camera, sounds, "looks nice" effects.
+- Never let the client say "give me 1000 coins". The server should check.
 
 ## How they talk
 They send messages using **RemoteEvents** (like a walkie-talkie):

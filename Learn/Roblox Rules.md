@@ -9,11 +9,11 @@ If players can type something that **other players see** (a sign, a pet name, a 
 - Text *you* wrote (like "Welcome to my game!") doesn't need filtering.
 
 ## Paid random items need odds
-Eggs, crates or spins that cost **Robux** and give a random prize have to:
-- Show the chance of getting each item (like "Dragon: 1%").
-- Be hidden from players in countries where they aren't allowed. Roblox tells the game who those players are.
+Eggs, crates, spins or luck boosts that give a random prize have to follow these rules if they cost **Robux**, or cost **coins that players can buy with Robux** (even if they can also earn them by playing):
+- Show the chance of getting each item before buying (like "Dragon: 1%"), and update it when a luck boost is active.
+- Be blocked for players in countries where they aren't allowed. Roblox tells the game who those players are.
 
-Random prizes that cost only in-game coins don't have these rules.
+Only random prizes bought with a currency that can **never** be bought with Robux are free of these rules. If you sell coins for Robux later, your eggs fall under the rules from that moment.
 
 ## Make your own game
 Get inspired by other games, but don't copy their name, characters, art or music.

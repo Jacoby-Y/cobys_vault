@@ -11,7 +11,7 @@
 #   ADD               new file upstream, missing here: apply copies it
 #   UPDATE            vault file never edited here (matches an upstream version): apply replaces it
 #   CUSTOMIZED        vault file edited here AND changed upstream: merge by hand, apply leaves it alone
-#   TEMPLATE_CHANGED  a game-note template changed upstream: the user's note stays, offer to adopt the change
+#   TEMPLATE_CHANGED  a game note or .claude/settings.json changed upstream: the user's copy stays, offer to adopt the change
 #   REMOVED_UPSTREAM  deleted upstream, still here: ask before deleting
 #
 # Everything runs inside main() so bash has read the whole script before apply overwrites it.
@@ -19,7 +19,7 @@
 # Paths that belong to the user's game: never overwritten, only added when missing.
 is_user_owned() {
   case "$1" in
-    "My Game/"* | Ideas/* | References/images/*) return 0 ;;
+    "My Game/"* | Ideas/* | References/images/* | .claude/settings.json | .claude/settings.local.json) return 0 ;;
     *) return 1 ;;
   esac
 }

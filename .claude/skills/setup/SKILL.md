@@ -8,7 +8,7 @@ description: First-time setup for a new Roblox game. Use when the user types /se
 Goal: in about 5 minutes, the user has a filled-in game idea, a short to-do list, and a working Studio connection. Keep it friendly and quick.
 
 ## 1. Check Roblox Studio is connected
-- Try `list_roblox_studios`. If it works and a place is open, say "✅ Studio is connected" and move on.
+- Try `list_roblox_studios`. If it works and a place is open, say "Studio is connected" and move on.
 - If the Roblox Studio tools aren't available, walk them through the "Connect Roblox Studio" steps in `README.md`, one step at a time, waiting for "done" between steps. Then ask them to start a new chat in this folder so the tools load.
 - If Studio is connected but no place is open, ask them to open one (File → New → Baseplate is a fine start).
 

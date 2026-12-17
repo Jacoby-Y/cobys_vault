@@ -11,7 +11,7 @@ _Not set up yet. Code lives in the place file. (Once set up: tool used, and the 
 - **Server systems:** `ServerScriptService/Systems/<System>` (a ModuleScript per system), started by one `ServerScriptService/Main` script in a fixed order.
 - **Client systems:** `StarterPlayerScripts/Systems/<System>`, started by one `StarterPlayerScripts/Main` LocalScript.
 - **Shared code and config:** `ReplicatedStorage/Shared/<Name>` (constants, item and enemy data tables, helper modules).
-- **UI:** `ReplicatedStorage/UI` (`Theme` and components; see `quality-ui`). Screens are built by client systems.
+- **UI:** the vault kit in `ReplicatedStorage/UI` (`Theme`, `Screen`, `Components`, `Behavior`; see `quality-ui`). Screens are real instances in `StarterGui` layers (HUD, Menus, Modals, Notifications), built in edit mode with `Components`; client systems find them in PlayerGui and connect events. Only dynamic items (list rows, toasts) are created at runtime.
 - **Assets:** `ReplicatedStorage/Assets` (things clients clone, like effects and UI art), `ServerStorage/Assets` (models only the server spawns).
 
 ## Module pattern

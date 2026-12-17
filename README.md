@@ -1,4 +1,4 @@
-# 🎮 Roblox Starter Vault for Claude
+# Roblox Starter Vault for Claude
 
 Make your own Roblox game with Claude, even if you've never coded.
 
@@ -8,7 +8,7 @@ This folder is your game's **notebook**. Claude reads it every time, so it remem
 
 ---
 
-## ⚡ Quick start: just tell Claude
+## Quick start: just tell Claude
 
 1. **Make an empty folder** wherever you want your game to live, like `Documents/My Roblox Game`.
 2. Open the **[Claude desktop app](https://claude.ai/download)**, click the **Code** tab, and pick that folder.
@@ -109,7 +109,7 @@ Make sure Studio is open with a game loaded, redo step 3, then close and reopen 
 Make sure you picked *this folder* in Claude's Code tab, not a folder inside it or above it.
 
 **Claude keeps asking permission to do things.**
-That's normal. It's asking before it changes your game. Click allow if it looks right.
+That's normal. Looking at your game (reading scripts, screenshots, the Output window) is already allowed, so Claude only asks before it *changes* something. Click allow if it looks right.
 
 **I messed something up in my game.**
 Tell Claude what happened and type `/fix`. If your game has been published or saved to Roblox, you can also roll back to an older version from **Version History** on your game's page in the [Creator Dashboard](https://create.roblox.com/dashboard/creations).

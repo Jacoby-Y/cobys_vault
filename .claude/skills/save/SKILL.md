@@ -11,4 +11,4 @@ description: Save the Roblox place and bring the game notes up to date. Use when
    - **Task still in progress?** Do a "Checkpoint": `Current.md` must say what's done, the exact next step, and what's temporary in Studio, so the next chat can carry on from it alone.
    - Anything still broken goes under "Open" in `Bugs.md`.
 3. **Tidy.** Check every file in `My Game/` against its size limit. Trim To-Do's "Done" to the last 10, merge or shorten anything over its limit, and delete what's no longer true.
-4. **Tell them** in a few lines: ✅ saved, what got done this session, and what comes next ("Next time, type `/next` to ..." with the next step from `Current.md`, or the top of the To-Do list).
+4. **Tell them** in a few lines: saved, what got done this session, and what comes next ("Next time, type `/next` to ..." with the next step from `Current.md`, or the top of the To-Do list).
